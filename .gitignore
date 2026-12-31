@@ -1,0 +1,18 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
+
+# Never commit sensitive financial documents
+*.pdf
+*.xlsx
+*.xls
+*.csv
+statements/
+private/
+.env
+
+# Claude Code local settings
+.claude/settings.local.json

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India Personal Tax & Wealth Masterclass — Zero to Hero</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--mut:#5b6478;--line:#e3e6ef;--pri:#3b4cca;--pri2:#6a3bca;
+--g:#14905b;--gbg:#e6f6ee;--o:#c77700;--obg:#fff4e0;--r:#c0392b;--rbg:#fdecea;--b:#1f6fd1;--bbg:#e8f1fd;--p:#7b3fc4;--pbg:#f2eafc;--t:#0f8a8a;--tbg:#e3f6f6}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--pri)}
+header{background:linear-gradient(135deg,#1b2470 0%,#3b4cca 50%,#7b3fc4 100%);color:#fff;padding:48px 24px 64px}
+header .wrap{max-width:1180px;margin:auto}
+header h1{margin:0 0 6px;font-size:34px;letter-spacing:-.5px}
+header p{margin:4px 0;opacity:.9;max-width:820px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 12px;font-size:13px}
+.layout{max-width:1180px;margin:-36px auto 40px;display:grid;grid-template-columns:230px 1fr;gap:24px;padding:0 16px}
+nav{position:sticky;top:12px;align-self:start;background:var(--card);border-radius:14px;padding:14px;box-shadow:0 4px 18px rgba(20,30,80,.08);font-size:13.5px}
+nav b{display:block;color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:1px;margin:8px 6px 4px}
+nav a{display:block;padding:5px 8px;border-radius:8px;text-decoration:none;color:var(--ink)}
+nav a:hover{background:var(--bbg);color:var(--pri)}
+main section{background:var(--card);border-radius:16px;padding:26px 30px;margin-bottom:22px;box-shadow:0 4px 18px rgba(20,30,80,.06)}
+h2{margin:0 0 4px;font-size:24px}
+h2 .n{display:inline-block;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border-radius:8px;padding:0 9px;margin-right:8px;font-size:18px}
+h3{margin:22px 0 8px;font-size:18px}
+h4{margin:14px 0 6px}
+.sub{color:var(--mut);margin:0 0 16px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card h4{margin-top:0}
+.tag{display:inline-block;font-size:11.5px;font-weight:600;border-radius:6px;padding:1px 8px;margin:0 4px 2px 0;vertical-align:middle}
+.tg{background:var(--gbg);color:var(--g)}.to{background:var(--obg);color:var(--o)}.tr{background:var(--rbg);color:var(--r)}
+.tb{background:var(--bbg);color:var(--b)}.tp{background:var(--pbg);color:var(--p)}.tt{background:var(--tbg);color:var(--t)}
+.callout{border-left:5px solid var(--b);background:var(--bbg);border-radius:10px;padding:12px 16px;margin:14px 0}
+.callout.warn{border-color:var(--o);background:var(--obg)}
+.callout.red{border-color:var(--r);background:var(--rbg)}
+.callout.ok{border-color:var(--g);background:var(--gbg)}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#f1f3fa;font-weight:600}
+tr:hover td{background:#fafbff}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+/* roadmap */
+.road{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin:18px 0 6px;position:relative}
+.stage{position:relative;padding:58px 8px 0;text-align:center}
+.stage:before{content:"";position:absolute;top:22px;left:0;right:0;height:6px;background:var(--c)}
+.stage:first-child:before{left:50%;border-radius:6px 0 0 6px}.stage:last-child:before{right:50%}
+.dot{position:absolute;top:6px;left:50%;transform:translateX(-50%);width:38px;height:38px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px #fff}
+.stage h4{margin:0;font-size:14px;color:var(--c)}
+.stage .bk{font-size:12.5px;color:var(--mut)}
+.stage .when{font-size:12px;font-weight:600;margin-top:4px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}nav{position:static}.road{grid-template-columns:1fr 1fr}}
+/* priority bars */
+.prio{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;margin:8px 0}
+.prio .k{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.bar{height:8px;border-radius:6px;background:#eceffa;margin-top:4px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--g),var(--b))}
+/* toc */
+details{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff}
+details>summary{cursor:pointer;padding:11px 16px;font-weight:600;list-style:none;display:flex;gap:10px;align-items:center}
+details>summary::-webkit-details-marker{display:none}
+details>summary:before{content:"▸";color:var(--pri);transition:.2s}
+details[open]>summary:before{transform:rotate(90deg)}
+details .body{padding:0 18px 12px 38px;font-size:14px}
+details .body ol{margin:4px 0;padding-left:18px}
+.bn{background:var(--c,#3b4cca);color:#fff;border-radius:6px;padding:0 8px;font-size:12.5px;min-width:62px;text-align:center}
+/* flow */
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px;margin:12px 0}
+.flow div{flex:1 1 130px;background:linear-gradient(180deg,#f4f6ff,#eef1fd);border:1px solid #d9def5;border-radius:10px;padding:10px;font-size:13px;text-align:center;position:relative}
+.flow div b{display:block;color:var(--pri);font-size:13.5px}
+.flow .arr{flex:0 0 18px;background:none;border:none;padding:0;display:flex;align-items:center;justify-content:center;color:var(--pri);font-size:20px}
+.check li{list-style:none;margin:5px 0;padding-left:4px}
+.check li:before{content:"☐ ";color:var(--pri);font-weight:700}
+ul.check{padding-left:6px}
+.mcq{border:1px dashed #cfd5ee;border-radius:10px;padding:10px 14px;margin:8px 0}
+.mcq details{border:none;margin:4px 0 0}.mcq details>summary{padding:2px 0;font-weight:500;color:var(--g)}
+.mcq details .body{padding:2px 0 4px 18px}
+.stat{border-radius:12px;padding:14px;color:#fff}
+.stat .v{font-size:24px;font-weight:700}.stat .l{font-size:12.5px;opacity:.92}
+footer{text-align:center;color:var(--mut);font-size:12.5px;padding:10px 0 40px}
+@media print{nav,header .pills{display:none}.layout{display:block;margin:0}main section{box-shadow:none;break-inside:avoid-page}details{break-inside:avoid}details:not([open]) .body{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>🇮🇳 India Personal Tax, Tax Planning & Wealth Creation</h1>
+<p><b>Zero-to-Hero Masterclass</b> for a salaried IT professional: 16 books, a study roadmap, a deadline calendar and the first chapter.</p>
+<p style="font-size:13.5px">Edition: <b>31 Dec 2026</b> · Current period: <b>Tax Year 2026-27</b> (1 Apr 2026 – 31 Mar 2027) · Educational research, not personalised tax or investment advice.</p>
+<div class="pills"><span class="pill">✅ All 16 books complete</span><span class="pill">🎯 New-regime focus</span><span class="pill">16 Books</span><span class="pill">6-Phase Roadmap</span><span class="pill">Before 31 March checklist</span><span class="pill">Official sources first</span><span class="pill">Book 0 · Chapter 1 included</span></div>
+</div></header>
+
+<div class="layout">
+<nav>
+<b>Start here</b>
+<a href="#law">⚖️ Law status 2026</a>
+<a href="#today">⏰ Urgent today</a>
+<a href="#prio">🎯 Top priorities</a>
+<a href="#road">🗺️ Learning roadmap</a>
+<b>Library</b>
+<a href="#toc">📚 Master TOC (16 books)</a>
+<a href="#key">⭐ Key topics for IT pros</a>
+<a href="#march">📅 Before 31 March 2027</a>
+<a href="#year">📈 Next 6–12 months</a>
+<a href="#res">🔗 Resources</a>
+<a href="#maint">🔄 Maintaining the library</a>
+<b>Lesson</b>
+<a href="#b0c1">📖 Book 0 · Ch 1</a>
+<a href="book-00-fundamentals.html">📘 Open Book 0 (full)</a>
+<a href="book-01-new-regime.html">📗 Open Book 1 (new regime)</a>
+<a href="book-02-salary-structuring.html">💼 Open Book 2 (salary)</a>
+<a href="book-03-retirement.html">🏦 Open Book 3 (retirement)</a>
+<a href="book-04-deductions-schemes.html">🧾 Open Book 4 (deductions)</a>
+<a href="book-05-every-income.html">🧩 Open Book 5 (every income)</a>
+<a href="book-06-capital-gains.html">📈 Open Book 6 (capital gains)</a>
+<a href="book-07-fno-trading.html">⚡ Open Book 7 (F&O trading)</a>
+<a href="book-08-credit-cards.html">💳 Open Book 8 (credit cards)</a>
+<a href="book-09-real-estate.html">🏠 Open Book 9 (real estate)</a>
+<a href="book-10-gold-alternatives.html">🪙 Open Book 10 (gold & alternatives)</a>
+<a href="book-11-loans-leverage.html">🏦 Open Book 11 (loans & leverage)</a>
+<a href="book-12-insurance-family.html">🛡️ Open Book 12 (insurance & family)</a>
+<a href="book-13-long-term-wealth.html">🌱 Open Book 13 (long-term wealth)</a>
+<a href="book-14-annual-system.html">🗓️ Open Book 14 (annual system)</a>
+<a href="book-15-case-studies.html">🧠 Open Book 15 (case studies)</a>
+<a href="#quick">🧮 Quick reference numbers</a>
+<a href="#quiz">✅ Knowledge test</a>
+<a href="#track">📋 Syllabus tracker</a>
+</nav>
+
+<main>
+
+<!-- LAW STATUS -->
+<section id="law">
+<h2><span class="n">!</span>The law changed in 2026: read this first</h2>
+<div class="callout warn">
+<b>From 1 April 2026, the Income-tax Act, 2025 replaced the Income-tax Act, 1961.</b> The new Act brings in a single <b>"tax year"</b> concept in place of the old "previous year / assessment year" pair, and it <b>renumbers almost every section</b>. The familiar names (80C, 80D, 24(b), 87A, 111A, 112A, 115BAC…) now have new section numbers, but most of the economic substance stays the same.
+</div>
+<div class="grid g2">
+<div class="card"><h4>📌 Which law applies?</h4>
+<table><tr><th>Income earned in</th><th>Governed by</th><th>Return filed in</th></tr>
+<tr><td>FY 2025-26 and earlier</td><td>Income-tax Act, 1961</td><td>AY 2026-27 (2026)</td></tr>
+<tr><td>Tax Year 2026-27 onward</td><td>Income-tax Act, 2025</td><td>2027 onward</td></tr></table></div>
+<div class="card"><h4>🧭 How this library handles it</h4>
+<ul style="margin:0;padding-left:18px">
+<li>Uses the <b>well-known old section names</b> as labels, because most guides, Form 16s and forums still use them.</li>
+<li>Each topic will add a <b>"new-Act section"</b> mapping, checked against the official text on incometaxindia.gov.in.</li>
+<li>Every number has a status tag: <span class="tag tg">Verified-stable</span> <span class="tag to">Verify each Budget</span> <span class="tag tr">Fact-dependent / CA advice</span></li>
+</ul></div>
+</div>
+</section>
+
+<!-- TODAY -->
+<section id="today">
+<h2><span class="n">⏰</span>Urgent: today is 31 December 2026</h2>
+<div class="callout red"><b>31 December 2026 is the last date</b> to file a <b>belated return</b> for FY 2025-26. Budget 2026 extended the <b>revised-return</b> window to <b>31 March 2027</b>, with a fee for late revisions. If you have a pending return, a missed capital/F&O loss to report, or a mistake to correct, <b>check the e-filing portal today</b>. Recent Budgets have adjusted these timelines, so confirm the current date on incometax.gov.in. After this date, the main remaining route is an <b>updated return (ITR-U)</b>. ITR-U carries extra tax, and it <b>cannot be used to report a loss or increase a carried-forward loss</b>.</div>
+</section>
+
+<!-- PRIORITIES -->
+<section id="prio">
+<h2><span class="n">🎯</span>What to prioritise first</h2>
+<p class="sub">Ranked by rupee impact for a typical salaried tech employee. The bars show relative impact.</p>
+<div class="prio"><div class="k">1</div><div><b>Old vs new regime</b> sets the frame for every other decision.<div class="bar"><i style="width:100%"></i></div></div></div>
+<div class="prio"><div class="k">2</div><div><b>Salary structuring</b>, especially employer NPS (80CCD(2)), which is one of the few big deductions that survives in the new regime.<div class="bar"><i style="width:88%"></i></div></div></div>
+<div class="prio"><div class="k">3</div><div><b>EPF / VPF / NPS</b>: decades of compounding with a tax wrapper.<div class="bar"><i style="width:80%"></i></div></div></div>
+<div class="prio"><div class="k">4</div><div><b>F&O and capital-loss management</b>. A late return forfeits losses you could otherwise carry forward.<div class="bar"><i style="width:70%"></i></div></div></div>
+<div class="prio"><div class="k">5</div><div><b>Asset allocation and monetisation</b>: turning idle land, gold and cash into productive wealth.<div class="bar"><i style="width:62%"></i></div></div></div>
+<div class="callout ok"><b>The golden rule:</b> a ₹1 lakh deduction does <b>not</b> save ₹1 lakh. At a 31.2% marginal rate it saves at most ₹31,200, and if the product behind it is poor, you can lose more than that. Judge every strategy on its <b>after-tax return, liquidity, risk and opportunity cost</b>.</div>
+</section>
+
+<!-- ROADMAP -->
+<section id="road">
+<h2><span class="n">🗺️</span>Visual learning roadmap</h2>
+<p class="sub">Study left to right. Each phase builds on the one before it. Timings assume about 3–4 hours a week.</p>
+<div class="road">
+<div class="stage" style="--c:#1f6fd1"><div class="dot">1</div><h4>Foundation</h4><div class="bk">Books 0 · 1 · 5</div><div class="when">Jan 2027</div></div>
+<div class="stage" style="--c:#14905b"><div class="dot">2</div><h4>Immediate optimisation</h4><div class="bk">Books 2 · 3 · 4</div><div class="when">Feb – Mar 2027</div></div>
+<div class="stage" style="--c:#c77700"><div class="dot">3</div><h4>Investment & trading tax</h4><div class="bk">Books 6 · 7 · 8</div><div class="when">Mar – Jun 2027</div></div>
+<div class="stage" style="--c:#c0392b"><div class="dot">4</div><h4>Assets & liabilities</h4><div class="bk">Books 9 · 10 · 11</div><div class="when">Jul – Sep 2027</div></div>
+<div class="stage" style="--c:#7b3fc4"><div class="dot">5</div><h4>Protection & wealth</h4><div class="bk">Books 12 · 13 · 15</div><div class="when">Oct – Dec 2027</div></div>
+<div class="stage" style="--c:#0f8a8a"><div class="dot">6</div><h4>Execution system</h4><div class="bk">Book 14</div><div class="when">Ongoing, every year</div></div>
+</div>
+<div class="callout">💡 <b>Shortcut:</b> read Book 14's January–March workflow in parallel with Phase 1, so this year's deadlines aren't missed while you learn.</div>
+</section>
+
+<!-- TOC -->
+<section id="toc">
+<h2><span class="n">📚</span>Master table of contents</h2>
+<p class="sub">Click a book to expand its chapters. Every chapter follows the 16-step teaching format (Fundamentals → Why it exists → Law → … → MCQs → Revision notes).</p>
+
+<details open style="--c:#1f6fd1"><summary><span class="bn" style="background:#1f6fd1">Book 0</span>Indian Personal Finance & Taxation Fundamentals <a href="book-00-fundamentals.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>How India's income-tax system works (taught below ↓)</li>
+<li>Direct vs indirect taxes; CBDT, Ministry of Finance, Income Tax Department</li>
+<li>PAN, Aadhaar linkage, TAN, TDS, TCS</li>
+<li>Tax year (new Act) vs FY/AY (old Act)</li>
+<li>Income → GTI → Total income → Tax: the computation ladder</li>
+<li>Deductions vs exemptions vs rebates vs surcharge vs cess</li>
+<li>Marginal vs effective tax rate</li>
+<li>Advance tax, self-assessment tax and interest for shortfalls</li>
+<li>Form 16, 16A, 26AS, AIS, TIS: what each shows</li>
+<li>ITR filing, processing, refunds, notices, assessments, appeals</li>
+<li>Reading a payslip, Form 16 and a tax computation</li>
+<li>Tax planning vs avoidance vs evasion</li></ol></div></details>
+
+<details style="--c:#1f6fd1"><summary><span class="bn" style="background:#1f6fd1">Book 1</span>New Tax Regime Deep Dive (vs Old) ★ <a href="book-01-new-regime.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Slabs, rebate, standard deduction, surcharge and cess under each regime</li>
+<li>Master availability table for every deduction and exemption</li>
+<li>HRA, LTA, 80C, 80D, 80CCD(1B)/(2), 24(b), 80E, 80G in each regime</li>
+<li>Step-by-step calculation method</li>
+<li>Break-even deductions: finding your crossover point</li>
+<li>Worked comparisons at ₹10L, 15L, 20L, 25L, 30L and 40L</li>
+<li>How salary structure shifts the answer</li>
+<li>Switching rules: salaried vs business/F&O income</li>
+<li>Decision flowchart and annual review</li></ol></div></details>
+
+<details style="--c:#14905b"><summary><span class="bn" style="background:#14905b">Book 2</span>Salary Structuring & Pre-Tax Employee Benefits <a href="book-02-salary-structuring.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Anatomy of a CTC: fixed, variable, employer contributions, notional items</li>
+<li>Basic, DA, HRA, special allowance</li>
+<li>Reimbursements: telephone/internet, books, food, conveyance, LTA</li>
+<li>Perquisites: car lease, accommodation, insurance, gifts, valuation rules</li>
+<li>Employer NPS, EPF, superannuation and the combined ₹7.5L cap</li>
+<li>Gratuity, leave encashment, retirement benefits</li>
+<li>ESOPs and RSUs: taxation at vesting/exercise and at sale; foreign RSU reporting</li>
+<li>Bonuses: joining, retention, variable, clawbacks</li>
+<li>A sample tax-efficient structure for each regime</li>
+<li>Evaluating and negotiating an offer letter; talking to HR/payroll</li></ol></div></details>
+
+<details style="--c:#14905b"><summary><span class="bn" style="background:#14905b">Book 3</span>EPF, VPF, EPS, NPS & Retirement Planning <a href="book-03-retirement.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>EPF: contributions, interest, ₹2.5L taxable-interest threshold, withdrawals, UAN, transfers, exempted trusts</li>
+<li>VPF: when it beats other debt options</li>
+<li>EPS: eligibility, pension formula, higher-pension option</li>
+<li>NPS Tier I/II, active vs auto choice, 80CCD, exit and annuity rules</li>
+<li>PPF, APY and other retirement options</li>
+<li>NPS vs EPF vs PPF vs mutual funds: a scorecard</li>
+<li>Retirement corpus maths and model portfolios for 20, 25 and 30 years</li></ol></div></details>
+
+<details style="--c:#14905b"><summary><span class="bn" style="background:#14905b">Book 4</span>Deductions, Exemptions & Government Savings Schemes <a href="book-04-deductions-schemes.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Catalogue of 80C, 80CCC, 80CCD, 80D, 80DD, 80DDB, 80E, 80G, 80GG, 80TTA/TTB, 24(b) and their new-Act equivalents</li>
+<li>Eligibility / limit / regime / conditions / example / best-use cards</li>
+<li>Small savings schemes: PPF, NSC, KVP, SSY, SCSS, POMIS, time deposits</li>
+<li>RBI Floating Rate Savings Bonds, T-Bills, G-Secs via RBI Retail Direct</li>
+<li>Which schemes fit you, your parents, children and seniors</li>
+<li>Tax-saving investment ≠ good investment: a filter checklist</li></ol></div></details>
+
+<details style="--c:#c77700"><summary><span class="bn" style="background:#c77700">Book 5</span>Taxation of Every Type of Income <a href="book-05-every-income.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>The five heads of income and how each item is classified</li>
+<li>Salary, bonus and perquisites</li>
+<li>Interest: savings, FD, RD, bonds; TDS and 15G/15H</li>
+<li>Dividends, rental income, capital gains, business/professional income</li>
+<li>Gifts, inheritance, insurance proceeds</li>
+<li>Foreign income, overseas assets, Schedule FA, DTAA and foreign tax credit</li>
+<li>Crypto and virtual digital assets</li>
+<li>Integrated example: salary + interest + dividend + rent + gains</li></ol></div></details>
+
+<details style="--c:#c77700"><summary><span class="bn" style="background:#c77700">Book 6</span>Stock Market Taxation & Capital Gains <a href="book-06-capital-gains.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Equity STCG/LTCG, holding periods, current rates, the ₹1.25L LTCG exemption</li>
+<li>STT, grandfathering, cost of acquisition</li>
+<li>Corporate actions: bonus, rights, splits, mergers, buybacks (taxed as capital gains again from 1 Apr 2026, after the Oct 2024–Mar 2026 dividend regime)</li>
+<li>Mutual funds by type: equity, debt (post-Apr 2023), hybrid, international, index, ETFs, gold ETFs</li>
+<li>REITs and InvITs</li>
+<li>Tax-loss and tax-gain harvesting; set-off and carry-forward; keeping a loss register</li>
+<li>Multi-year scenarios</li></ol></div></details>
+
+<details style="--c:#c77700"><summary><span class="bn" style="background:#c77700">Book 7</span>F&O, Intraday & Trading Taxation ★ <a href="book-07-fno-trading.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Speculative (intraday) vs non-speculative (F&O) business income</li>
+<li>Turnover calculation for futures and options</li>
+<li>Allowable expenses, books of accounts, tax-audit thresholds</li>
+<li>ITR-3, advance tax, the regime-switching restriction</li>
+<li>Set-off matrix (each loss type against salary, interest, rent, gains, business income, future years)</li>
+<li>Carry-forward periods: 4 / 8 years; the on-time-filing condition</li>
+<li>A three-year worked case</li>
+<li>Commodity and currency derivatives</li></ol></div></details>
+
+<details style="--c:#c77700"><summary><span class="bn" style="background:#c77700">Book 8</span>Credit Cards, Rewards, Cashback & Taxation <a href="book-08-credit-cards.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Points, cashback, miles, welcome and milestone benefits: settled vs unsettled positions</li>
+<li>Personal vs business vs employer-card rewards</li>
+<li>Referral income and promotional gifts; TDS on business perquisites</li>
+<li>What to disclose in your ITR</li>
+<li>Maximising real value without overspending; card portfolio design</li></ol></div></details>
+
+<details style="--c:#c0392b"><summary><span class="bn" style="background:#c0392b">Book 9</span>Real Estate, Land & Property Wealth <a href="book-09-real-estate.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Buying: residential, land, agricultural land, commercial; stamp duty; TDS on purchase</li>
+<li>Due diligence: title, encumbrance, approvals, zoning, litigation</li>
+<li>Rental income: 30% standard deduction, interest, vacancy</li>
+<li>Selling: STCG/LTCG, indexation options, exemptions (54, 54EC, 54F) and caps</li>
+<li>Joint, inherited and gifted property</li>
+<li>Monetisation: lease, joint development, subdivision, loan against property</li>
+<li>Buy vs rent; prepay vs invest; property vs financial assets</li>
+<li>Case studies for an IT professional</li></ol></div></details>
+
+<details style="--c:#c0392b"><summary><span class="bn" style="background:#c0392b">Book 10</span>Gold, Physical Assets & Alternatives <a href="book-10-gold-alternatives.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Physical gold, jewellery, digital gold, gold ETFs and funds</li>
+<li>Sovereign Gold Bonds: existing holdings, redemption and tax (no new tranches recently; verify)</li>
+<li>Silver and other metals</li>
+<li>REITs, InvITs and other alternatives</li>
+<li>Comparison grid: tax, liquidity, costs, risk, regulator, counterparty risk</li>
+<li>Gold loan vs selling gold</li></ol></div></details>
+
+<details style="--c:#c0392b"><summary><span class="bn" style="background:#c0392b">Book 11</span>Loans, Credit Score & Leverage <a href="book-11-loans-leverage.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Interest maths: reducing vs flat, fixed vs floating, EMI, true cost</li>
+<li>Home, vehicle, personal, education, gold, LAP, LAS/LAMF, FD loans</li>
+<li>Credit-card EMI, BNPL, overdrafts</li>
+<li>Credit scores: how they are built and repaired</li>
+<li>Prepay or invest: the decision framework</li>
+<li>When leverage destroys wealth</li></ol></div></details>
+
+<details style="--c:#7b3fc4"><summary><span class="bn" style="background:#7b3fc4">Book 12</span>Insurance, Risk & Family Planning <a href="book-12-insurance-family.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Term, health, super top-up, accident, critical illness, disability</li>
+<li>Motor, home, travel</li>
+<li>Tax treatment of premiums and claims</li>
+<li>Emergency fund, liquidity ladder, medical inflation</li>
+<li>Supporting parents</li>
+<li>Nominees vs legal heirs, wills, POA, succession, document vault</li></ol></div></details>
+
+<details style="--c:#7b3fc4"><summary><span class="bn" style="background:#7b3fc4">Book 13</span>Building & Monetising Long-Term Wealth <a href="book-13-long-term-wealth.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Income vs cash flow vs net worth vs liquid wealth</li>
+<li>Seven engines of wealth, compared</li>
+<li>Asset allocation, rebalancing, tax-aware selling</li>
+<li>Multiple income streams and idle-asset monetisation</li>
+<li>Responsible secured borrowing</li>
+<li>5, 10, 15 and 25-year roadmaps</li></ol></div></details>
+
+<details style="--c:#0f8a8a"><summary><span class="bn" style="background:#0f8a8a">Book 14</span>Annual Tax Planning & ITR Filing System <a href="book-14-annual-system.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Quarterly workflow (Apr–Jun, Jul–Sep, Oct–Dec, Jan–Mar)</li>
+<li>Deadline calendar, verified each year</li>
+<li>Document checklists: salaried, investor, trader, property owner</li>
+<li>Reconciliation: Form 16 ↔ AIS/TIS ↔ 26AS ↔ broker P&L ↔ CAS ↔ bank statements</li>
+<li>Choosing an ITR form, filing, e-verifying, tracking refunds, answering notices</li></ol></div></details>
+
+<details style="--c:#7b3fc4"><summary><span class="bn" style="background:#7b3fc4">Book 15</span>Advanced Strategy & Case Studies <a href="book-15-case-studies.html" style="margin-left:auto;font-size:13px">Open book →</a></summary><div class="body"><ol>
+<li>Salary + interest + dividends</li><li>Salary + equity gains + F&O losses</li><li>Salary + rent + home loan</li>
+<li>Salary + ESOP/RSU (including foreign)</li><li>Property sale and reinvestment</li><li>Cash, gold, land and stocks portfolio</li>
+<li>Home loan plus surplus investments</li><li>Pre-retirement transition</li><li>Intergenerational wealth transfer</li></ol></div></details>
+</section>
+
+<!-- KEY TOPICS -->
+<section id="key">
+<h2><span class="n">⭐</span>Most important topics for a salaried IT professional</h2>
+<div class="grid g3">
+<div class="card"><span class="tag tb">Book 1</span><h4>Regime choice</h4>Since the Budget 2025 slabs, the new regime wins for most people unless HRA plus home-loan interest is large. Run the numbers every year.</div>
+<div class="card"><span class="tag tg">Book 2</span><h4>Employer NPS (80CCD(2))</h4>Up to 14% of basic salary is deductible in the <b>new</b> regime (10% in old). This is often the biggest legal lever left.</div>
+<div class="card"><span class="tag tg">Book 2</span><h4>RSUs / ESOPs</h4>Taxed twice: as salary at vest/exercise, then as capital gains at sale. Foreign RSUs need <b>Schedule FA</b>; non-disclosure risks Black Money Act penalties.</div>
+<div class="card"><span class="tag tg">Book 3</span><h4>EPF/VPF tax limits</h4>Interest on employee contributions above ₹2.5L a year is taxable. Employer EPF+NPS+superannuation above ₹7.5L is a taxable perquisite.</div>
+<div class="card"><span class="tag to">Book 6</span><h4>Equity LTCG harvesting</h4>₹1.25L of equity LTCG is tax-free each year. Book and rebuy gains (genuinely) to reset the cost base.</div>
+<div class="card"><span class="tag to">Book 7</span><h4>F&O losses</h4>File <b>ITR-3 on time</b> or lose carry-forward. Losses can't reduce salary. Turnover may trigger an audit.</div>
+<div class="card"><span class="tag tr">Book 9</span><h4>Home purchase</h4>Old regime: ₹2L interest deduction (self-occupied). New regime: none for self-occupied. Buy vs rent depends mostly on price-to-rent ratio, not tax.</div>
+<div class="card"><span class="tag tp">Book 12</span><h4>Term + health cover first</h4>Protection comes before investment. Employer group cover ends when you change jobs, so hold your own policy too.</div>
+<div class="card"><span class="tag tt">Book 14</span><h4>AIS reconciliation</h4>Most notices come from mismatches with AIS. Check it before filing, every year.</div>
+</div>
+</section>
+
+<!-- MARCH -->
+<section id="march">
+<h2><span class="n">📅</span>Study and act before 31 March 2027</h2>
+<p class="sub">Tax Year 2026-27 closes on 31 March 2027. Each action below shows the book that covers it.</p>
+<table>
+<tr><th>When</th><th>Action</th><th>Book</th></tr>
+<tr><td><b>Now – Jan</b></td><td>Compute tax under both regimes from the YTD payslip; confirm the regime declared to payroll</td><td>1</td></tr>
+<tr><td>Now – Jan</td><td>Check AIS/TIS for the year to date; fix mismatches early</td><td>0, 14</td></tr>
+<tr><td><b>Jan – Feb</b></td><td>Submit investment proofs to payroll (rent receipts, landlord PAN if rent > ₹1L/yr, 80C/80D, home-loan certificate)</td><td>2, 4</td></tr>
+<tr><td>Jan – Feb</td><td>Old regime only: fill any gap in 80C (₹1.5L), 80D and 80CCD(1B) (₹50k), but only with products you'd buy anyway</td><td>4</td></tr>
+<tr><td><b>1 Feb 2027</b></td><td>Union Budget: note changes for Tax Year 2027-28 and update this library</td><td>All</td></tr>
+<tr><td>Feb – Mar</td><td>Tax-loss harvesting (book genuine losses) and LTCG harvesting up to ₹1.25L</td><td>6</td></tr>
+<tr><td>Feb – Mar</td><td>Ask HR about employer NPS / salary restructuring for next year's cycle</td><td>2, 3</td></tr>
+<tr><td>Before 31 Mar</td><td>Minimum deposits to keep PPF/SSY/NPS accounts active</td><td>3, 4</td></tr>
+<tr><td><b>15 Mar 2027</b></td><td>Advance tax: 100% due cumulatively if non-salary tax (gains, F&O, interest, rent) exceeds ₹10,000</td><td>0, 7</td></tr>
+<tr><td>31 Mar 2027</td><td>Year-end snapshot: net worth, loss register, holdings and cost basis</td><td>13, 14</td></tr>
+</table>
+</section>
+
+<!-- YEAR -->
+<section id="year">
+<h2><span class="n">📈</span>Progressive plan: next 6–12 months</h2>
+<div class="grid g2">
+<div class="card" style="border-top:4px solid #1f6fd1"><h4>Apr – Jun 2027</h4><ul><li>Declare regime and structure for Tax Year 2027-28</li><li>Review EPF/VPF/NPS contribution rates</li><li>Books 6–7: build the capital-loss register</li><li>15 Jun: first advance-tax instalment (15%)</li></ul></div>
+<div class="card" style="border-top:4px solid #14905b"><h4>Jul – Sep 2027</h4><ul><li>Reconcile Form 16 ↔ AIS ↔ 26AS ↔ broker P&L</li><li>File the return on time (31 Jul if no audit; verify)</li><li>Books 8–9: rewards, property</li><li>15 Sep: advance tax (45% cumulative)</li></ul></div>
+<div class="card" style="border-top:4px solid #c77700"><h4>Oct – Dec 2027</h4><ul><li>Books 10–12: gold, loans, insurance</li><li>Insurance and nominee audit; write or update a will</li><li>15 Dec: advance tax (75% cumulative)</li><li>Mid-year portfolio rebalance</li></ul></div>
+<div class="card" style="border-top:4px solid #7b3fc4"><h4>Ongoing</h4><ul><li>Books 13 and 15: wealth roadmap and case studies</li><li>Part III: personal financial profile → 10 personal reports</li><li>Book 14 becomes your permanent annual SOP</li></ul></div>
+</div>
+</section>
+
+<!-- RESOURCES -->
+<section id="res">
+<h2><span class="n">🔗</span>Official websites & learning resources</h2>
+<h3>Tier 1: Primary / official (legal authority)</h3>
+<table>
+<tr><th>Source</th><th>Use it for</th></tr>
+<tr><td><a href="https://www.incometax.gov.in">incometax.gov.in</a></td><td>E-filing, AIS/TIS, 26AS, tax calculator, regime comparison, ITR utilities</td></tr>
+<tr><td><a href="https://incometaxindia.gov.in">incometaxindia.gov.in</a></td><td>Bare Acts (1961 and 2025), Rules, CBDT circulars and notifications, tax-payer guides</td></tr>
+<tr><td><a href="https://www.indiabudget.gov.in">indiabudget.gov.in</a></td><td>Budget speech, Finance Bill, memorandum explaining provisions</td></tr>
+<tr><td><a href="https://egazette.gov.in">egazette.gov.in</a></td><td>Final notified text of laws</td></tr>
+<tr><td><a href="https://www.epfindia.gov.in">epfindia.gov.in</a></td><td>EPF/EPS rules, passbook, claims, interest rates</td></tr>
+<tr><td><a href="https://www.pfrda.org.in">pfrda.org.in</a> · <a href="https://npstrust.org.in">npstrust.org.in</a></td><td>NPS rules, withdrawals, fund returns</td></tr>
+<tr><td><a href="https://www.rbi.org.in">rbi.org.in</a> · <a href="https://rbiretaildirect.org.in">rbiretaildirect.org.in</a></td><td>Banking rules, FRSB, G-Secs and T-Bills for retail investors</td></tr>
+<tr><td><a href="https://www.sebi.gov.in">sebi.gov.in</a> · <a href="https://investor.sebi.gov.in">investor.sebi.gov.in</a></td><td>Market regulation, F&O studies, investor education</td></tr>
+<tr><td><a href="https://www.nseindia.com">NSE</a> · <a href="https://www.bseindia.com">BSE</a> · <a href="https://www.amfiindia.com">AMFI</a></td><td>Corporate actions, STT, MF data, NAV history, investor awareness</td></tr>
+<tr><td><a href="https://www.nsiindia.gov.in">nsiindia.gov.in</a> · <a href="https://www.indiapost.gov.in">indiapost.gov.in</a></td><td>Small-savings schemes and current quarterly rates</td></tr>
+<tr><td><a href="https://www.irdai.gov.in">irdai.gov.in</a> · <a href="https://www.cibil.com">CIBIL</a></td><td>Insurance regulation and claim ratios; credit report</td></tr>
+</table>
+<h3>Tier 2: Independent learning (free first)</h3>
+<div class="grid g3">
+<div class="card"><span class="tag tg">Free</span><h4>ICAI BoS study material</h4>CA Intermediate taxation modules. Rigorous and updated for each Finance Act.</div>
+<div class="card"><span class="tag tg">Free</span><h4>Zerodha Varsity</h4>Markets, F&O and a dedicated taxation module for traders.</div>
+<div class="card"><span class="tag tg">Free</span><h4>SEBI / NISM investor material</h4>Neutral investor education. NISM certifications are optional and low-cost.</div>
+<div class="card"><span class="tag tb">Book</span><h4><i>Let's Talk Money</i> by Monika Halan</h4>The best Indian personal-finance foundation book.</div>
+<div class="card"><span class="tag tb">Book</span><h4>Singhania's <i>Students' Guide to Income Tax</i></h4>(Taxmann) A deep reference; buy the edition for the current year.</div>
+<div class="card"><span class="tag to">Community</span><h4>r/IndiaInvestments · r/personalfinanceindia · freefincal</h4>For practical experience and common mistakes. <b>Verify every claim</b> against Tier 1.</div>
+</div>
+</section>
+
+<!-- MAINTENANCE -->
+<section id="maint">
+<h2><span class="n">🔄</span>How we maintain this library every year</h2>
+<div class="flow">
+<div><b>1 Feb</b>Budget speech and Finance Bill: log the proposed changes</div><div class="arr">→</div>
+<div><b>Mar</b>Finance Act enacted: change "proposed" to "law"</div><div class="arr">→</div>
+<div><b>Apr</b>Update rates and limits; re-run the regime calculator</div><div class="arr">→</div>
+<div><b>Jun – Jul</b>New ITR forms and AIS changes: update Book 14</div><div class="arr">→</div>
+<div><b>Ongoing</b>CBDT circulars, SEBI/EPFO/PFRDA rule changes</div>
+</div>
+<table>
+<tr><th>Mechanism</th><th>How it works</th></tr>
+<tr><td>Edition stamp</td><td>Every book carries "Valid for Tax Year ____ · Last verified on ____"</td></tr>
+<tr><td>Status tags</td><td><span class="tag tg">Verified-stable</span> <span class="tag to">Verify each Budget</span> <span class="tag tr">Fact-dependent</span> <span class="tag tp">Proposed, not yet law</span></td></tr>
+<tr><td>Change log</td><td>One row per change: date, provision, old → new, books affected, source link</td></tr>
+<tr><td>Section map</td><td>Old 1961 section ↔ new 2025 section, filled in as we cover each topic</td></tr>
+<tr><td>One conversation per book</td><td>Keeps calculations, sources and revision notes separate and searchable</td></tr>
+</table>
+</section>
+
+<!-- BOOK 0 CH 1 -->
+<section id="b0c1">
+<h2><span class="n">📖</span>Book 0 · Chapter 1: How India's income-tax system works</h2>
+<p class="sub">Learning objectives: (1) know where the power to tax comes from, (2) trace how any rupee of income becomes tax, (3) tell deductions, exemptions and rebates apart, (4) work out your marginal and effective rates.</p>
+
+<h3>1 · Fundamentals</h3>
+<p>Income tax is a <b>direct tax</b>: you pay it on your own income to the Central Government. Every <b>person</b> (an individual, HUF, company, firm and so on) whose income is above the exemption limit pays tax on their <b>total income</b> for a <b>tax year</b>, at rates set by that year's <b>Finance Act</b>. Your employer and banks collect part of it in advance (TDS). You settle the balance and report everything in your <b>Income Tax Return (ITR)</b>.</p>
+
+<h3>2 · Why it exists</h3>
+<p>It funds the Union Budget. Progressive slabs mean higher earners pay a higher share. Deductions are used as policy nudges (saving, insurance, housing). Since 2020 the government has been moving toward a <b>simpler, low-deduction "new regime"</b>, which became the default in 2023.</p>
+
+<h3>3 · Legal framework</h3>
+<table>
+<tr><th>Layer</th><th>What it does</th></tr>
+<tr><td>Constitution: Art. 265; Union List Entry 82</td><td>No tax without authority of law; Parliament taxes non-agricultural income</td></tr>
+<tr><td><b>Income-tax Act, 2025</b> (in force from 1 Apr 2026)</td><td>The charging law: heads of income, deductions, set-off, procedure. Replaced the 1961 Act.</td></tr>
+<tr><td>Income-tax Rules</td><td>Detail: perquisite valuation, forms, procedures</td></tr>
+<tr><td>Annual Finance Act</td><td>Sets slab rates, surcharge and cess; amends the Act</td></tr>
+<tr><td>CBDT (under the Central Boards of Revenue Act, 1963)</td><td>Administers the law; issues circulars and notifications</td></tr>
+<tr><td>Courts and tribunals (ITAT, High Courts, Supreme Court)</td><td>Interpret disputed provisions</td></tr>
+</table>
+
+<h3>4 · Who it applies to (eligibility)</h3>
+<p>Your <b>residential status</b> decides scope: <b>Residents</b> are taxed on worldwide income; <b>non-residents</b> only on India-sourced income; <b>RNOR</b> falls in between. A salaried IT employee living in India is almost always a <b>resident</b>, so foreign RSUs and foreign bank interest are taxable in India and must be disclosed.</p>
+
+<h3>5 · The computation ladder (tax impact)</h3>
+<div class="flow">
+<div><b>Five heads</b>Salary · House property · Business/profession · Capital gains · Other sources</div><div class="arr">→</div>
+<div><b>Set-off & clubbing</b>Losses against income, within the rules</div><div class="arr">→</div>
+<div><b>Gross Total Income</b></div><div class="arr">→</div>
+<div><b>− Deductions</b>(80C, 80D…; mostly old regime)</div><div class="arr">→</div>
+<div><b>Total Income</b>rounded to ₹10</div><div class="arr">→</div>
+<div><b>Tax</b>slab rates + special rates (e.g. capital gains)</div><div class="arr">→</div>
+<div><b>− Rebate (87A) + Surcharge + 4% Cess</b></div><div class="arr">→</div>
+<div><b>− TDS / TCS / Advance tax</b>= Payable or refund</div>
+</div>
+<div class="grid g3">
+<div class="card"><span class="tag tb">Exemption</span><h4>Never enters income</h4>e.g. the HRA exemption, PPF interest. Applied <i>inside</i> a head of income.</div>
+<div class="card"><span class="tag tg">Deduction</span><h4>Subtracted from GTI</h4>e.g. 80C, 80D, employer NPS. Reduces <i>taxable income</i>.</div>
+<div class="card"><span class="tag tp">Rebate</span><h4>Subtracted from tax</h4>e.g. 87A. Reduces <i>tax itself</i>, and only below an income limit.</div>
+</div>
+
+<h3>6 · Calculation: worked example (Tax Year 2026-27)</h3>
+<p><b>Priya</b>, an IT engineer, earns gross taxable salary of <b>₹18,00,000</b> (employer PF excluded) and has no other income. In the old regime she would claim 80C ₹1.5L, 80D ₹25k and 80CCD(1B) ₹50k. She pays no rent and has no home loan.</p>
+<div class="grid g2">
+<div class="card" style="border-top:4px solid #14905b"><h4>New regime <span class="tag to">Verify slabs</span></h4>
+<table>
+<tr><td>Gross salary</td><td class="num">18,00,000</td></tr>
+<tr><td>− Standard deduction</td><td class="num">75,000</td></tr>
+<tr><th>Taxable income</th><th class="num">17,25,000</th></tr>
+<tr><td>0–4L @0%</td><td class="num">0</td></tr>
+<tr><td>4–8L @5%</td><td class="num">20,000</td></tr>
+<tr><td>8–12L @10%</td><td class="num">40,000</td></tr>
+<tr><td>12–16L @15%</td><td class="num">60,000</td></tr>
+<tr><td>16–17.25L @20%</td><td class="num">25,000</td></tr>
+<tr><td>+ 4% cess</td><td class="num">5,800</td></tr>
+<tr><th>Total tax</th><th class="num" style="color:#14905b">₹1,50,800</th></tr>
+</table></div>
+<div class="card" style="border-top:4px solid #c0392b"><h4>Old regime</h4>
+<table>
+<tr><td>Gross salary</td><td class="num">18,00,000</td></tr>
+<tr><td>− Standard deduction</td><td class="num">50,000</td></tr>
+<tr><td>− 80C + 80D + 80CCD(1B)</td><td class="num">2,25,000</td></tr>
+<tr><th>Taxable income</th><th class="num">15,25,000</th></tr>
+<tr><td>0–2.5L @0%</td><td class="num">0</td></tr>
+<tr><td>2.5–5L @5%</td><td class="num">12,500</td></tr>
+<tr><td>5–10L @20%</td><td class="num">1,00,000</td></tr>
+<tr><td>10–15.25L @30%</td><td class="num">1,57,500</td></tr>
+<tr><td>+ 4% cess</td><td class="num">10,800</td></tr>
+<tr><td></td><td></td></tr>
+<tr><th>Total tax</th><th class="num" style="color:#c0392b">₹2,80,800</th></tr>
+</table></div>
+</div>
+<div class="grid g3" style="margin-top:12px">
+<div class="stat" style="background:linear-gradient(135deg,#14905b,#1f6fd1)"><div class="v">₹1,30,000</div><div class="l">saved by choosing the new regime</div></div>
+<div class="stat" style="background:linear-gradient(135deg,#3b4cca,#7b3fc4)"><div class="v">8.4%</div><div class="l">effective rate (1,50,800 ÷ 18,00,000)</div></div>
+<div class="stat" style="background:linear-gradient(135deg,#c77700,#c0392b)"><div class="v">20.8%</div><div class="l">marginal rate: tax on her next ₹100 (20% + cess)</div></div>
+</div>
+<div class="callout"><b>Takeaway:</b> she spent ₹2.25L on tax-saving products and still paid ₹1.3L more in the old regime. The old regime only wins once total deductions (including HRA and home-loan interest) pass the break-even point, which Book 1 calculates for each salary level.</div>
+<div class="callout warn"><b>Rebate cliff:</b> in the new regime, taxable income up to ₹12L pays zero tax through the 87A rebate (about ₹12.75L of salary). One rupee above ₹12L would normally bring ₹60k of tax, but <b>marginal relief</b> caps the extra tax at the income above ₹12L. The rebate <b>does not</b> cover special-rate income such as STCG on equity.</div>
+
+<h3>7 · Practical application for an IT employee</h3>
+<ul>
+<li>Get your <b>marginal rate</b>. It decides the true value of every deduction, every FD and every debt fund.</li>
+<li>Your <b>effective rate</b> is what you actually pay. Use it for budgeting, not for decisions.</li>
+<li>Salary is <b>taxed when due or paid, whichever is earlier</b>. Arrears and bonuses can change the slab you land in.</li>
+</ul>
+
+<h3>8 · Short-term benefits (this tax year)</h3>
+<ul class="check">
+<li>Download your YTD payslips and AIS; rerun the calculation above with your own numbers</li>
+<li>Confirm the regime you declared to payroll matches the cheaper result</li>
+<li>If you have other income (FD interest, capital gains, F&O), check whether the <b>15 March advance tax</b> applies</li>
+</ul>
+
+<h3>9 · Long-term benefits (5–20+ years)</h3>
+<p>Once you understand the ladder, you can place each rupee deliberately. Salary hikes, RSUs, rental income and capital gains each land on a different rung with different rates. Over a career, structuring where income lands and when it is realised compounds into lakhs of rupees.</p>
+
+<h3>10 · Risks, limitations & common mistakes</h3>
+<ul>
+<li>❌ Thinking a ₹1L deduction means ₹1L saved</li>
+<li>❌ Ignoring AIS: unreported FD interest is the most common cause of notices</li>
+<li>❌ Assuming TDS means "fully paid". Interest and gains often need more tax.</li>
+<li>❌ Reading pre-2026 articles that quote old section numbers or old slabs as current law</li>
+</ul>
+
+<h3>11–13 · Strategies, official resources & community insights</h3>
+<ul>
+<li><b>What informed taxpayers do:</b> calculate under both regimes every April and January. Treat tax as one input to investing, not the goal.</li>
+<li><b>Official:</b> the incometax.gov.in calculator; the "Tax Payer Services" guides on incometaxindia.gov.in.</li>
+<li><b>Community (anecdotal, verify):</b> Reddit threads often report that the new regime wins "unless you pay high rent in a metro or have a big home loan". That matches the arithmetic, but your break-even is personal.</li>
+</ul>
+
+<h3>14 · Action checklist</h3>
+<ul class="check">
+<li>Note your gross salary, deductions and other income (placeholders are fine)</li>
+<li>Compute tax under both regimes using the template above</li>
+<li>Write down your marginal and effective rates</li>
+<li>Log in to the e-filing portal and download your AIS</li>
+</ul>
+
+<h3 id="quick">🧮 Quick-reference numbers</h3>
+<table>
+<tr><th>Item</th><th>New regime</th><th>Old regime</th><th>Status</th></tr>
+<tr><td>Slabs</td><td>0–4L nil · 4–8L 5% · 8–12L 10% · 12–16L 15% · 16–20L 20% · 20–24L 25% · &gt;24L 30%</td><td>0–2.5L nil · 2.5–5L 5% · 5–10L 20% · &gt;10L 30%</td><td><span class="tag to">Verify each Budget</span></td></tr>
+<tr><td>Standard deduction (salary)</td><td>₹75,000</td><td>₹50,000</td><td><span class="tag to">Verify</span></td></tr>
+<tr><td>87A rebate</td><td>Up to ₹60,000 (income ≤ ₹12L)</td><td>Up to ₹12,500 (income ≤ ₹5L)</td><td><span class="tag to">Verify</span></td></tr>
+<tr><td>Surcharge</td><td>10% &gt;50L · 15% &gt;1Cr · 25% &gt;2Cr (cap)</td><td>Same + 37% &gt;5Cr</td><td><span class="tag to">Verify</span></td></tr>
+<tr><td>Health & education cess</td><td colspan="2">4% on tax + surcharge</td><td><span class="tag tg">Stable</span></td></tr>
+<tr><td>Equity STCG / LTCG</td><td colspan="2">20% / 12.5% above ₹1.25L (since 23 Jul 2024)</td><td><span class="tag to">Verify</span></td></tr>
+<tr><td>Employer NPS deduction</td><td>14% of basic + DA</td><td>10% of basic + DA</td><td><span class="tag to">Verify</span></td></tr>
+<tr><td>Advance tax instalments</td><td colspan="2">15 Jun 15% · 15 Sep 45% · 15 Dec 75% · 15 Mar 100%</td><td><span class="tag tg">Stable</span></td></tr>
+</table>
+<p style="font-size:12.5px;color:var(--mut)">Figures reflect the Finance Act 2025 positions carried into the Income-tax Act, 2025. Confirm against the Finance Act in force before filing, because Budget 2027 (1 Feb 2027) may change them for the next tax year.</p>
+
+<h3 id="quiz">15 · Knowledge test</h3>
+<div class="mcq"><b>Q1.</b> HRA exemption, 80C deduction and 87A rebate reduce, respectively: (a) tax, income, GTI (b) income within a head, GTI, tax payable (c) all reduce tax
+<details><summary>Answer</summary><div class="body"><b>(b)</b>. An exemption works inside a head of income, a deduction comes off GTI, and a rebate comes off the tax.</div></details></div>
+<div class="mcq"><b>Q2.</b> In the new regime, salary is ₹12,75,000 with no other income. What is the tax?
+<details><summary>Answer</summary><div class="body"><b>Nil.</b> ₹12.75L − ₹75k SD = ₹12L. The slab tax of ₹60,000 is fully rebated under 87A.</div></details></div>
+<div class="mcq"><b>Q3.</b> Same person, plus ₹1L STCG on listed equity. Is the tax still nil?
+<details><summary>Answer</summary><div class="body"><b>No.</b> Total income is now ₹13L, above the ₹12L limit, so the 87A rebate is lost. Slab tax on ₹12L is ₹60,000 and STCG of ₹1L at 20% is ₹20,000, giving about ₹83,200 with cess. Lesson: one capital gain can wipe out the whole rebate. Marginal-relief edge cases are <span class="tag tr">Fact-dependent</span>.</div></details></div>
+<div class="mcq"><b>Q4.</b> Your marginal rate is 31.2%. How much tax does a ₹50,000 80CCD(1B) deduction save in the old regime?
+<details><summary>Answer</summary><div class="body"><b>₹15,600</b> (50,000 × 31.2%), not ₹50,000.</div></details></div>
+<div class="mcq"><b>Q5.</b> Which body issues circulars that interpret income-tax law? (a) SEBI (b) CBDT (c) RBI
+<details><summary>Answer</summary><div class="body"><b>(b) CBDT</b>, the Central Board of Direct Taxes.</div></details></div>
+<div class="mcq"><b>Q6.</b> Your employer deducts TDS correctly, and you also earn ₹80,000 of FD interest with 10% TDS at the bank. Do you owe more tax at the 30% slab?
+<details><summary>Answer</summary><div class="body"><b>Yes.</b> You owe about 20% more on ₹80k plus cess (≈₹16,640). Bank TDS covers only 10%. If the shortfall exceeds ₹10k, advance tax applies.</div></details></div>
+
+<h3>16 · Revision notes & glossary</h3>
+<div class="grid g2">
+<div class="card"><h4>Five-line summary</h4><ol style="margin:0;padding-left:18px">
+<li>The 2025 Act has applied since 1 Apr 2026 and uses the term "tax year".</li>
+<li>Five heads → GTI → deductions → total income → tax → rebate → surcharge → cess → minus prepaid taxes.</li>
+<li>Exemption ≠ deduction ≠ rebate.</li>
+<li>The new regime is the default and usually cheaper; check yours every year.</li>
+<li>Decide with your marginal rate; budget with your effective rate.</li></ol></div>
+<div class="card"><h4>Glossary</h4>
+<b>GTI</b>: Gross Total Income, before deductions · <b>TDS</b>: tax deducted at source by the payer · <b>AIS</b>: Annual Information Statement · <b>Cess</b>: a 4% levy on top of tax · <b>Surcharge</b>: extra tax on high incomes · <b>Marginal relief</b>: a cap that stops a small extra income causing a big tax jump</div>
+</div>
+<div class="callout ok">✅ <b>End of Chapter 1.</b> When you're ready, the next chapter is <b>Book 0 · Ch 2: Direct vs indirect taxes and the tax authorities</b>. Or share your numbers (placeholders are fine) and we'll run your personal regime comparison.</div>
+</section>
+
+<!-- TRACKER -->
+<section id="track">
+<h2><span class="n">📋</span>Master syllabus tracker</h2>
+<table>
+<tr><th>Book</th><th>Status</th><th>Last verified</th><th>Needs update due to law change?</th></tr>
+<tr><td><a href="book-00-fundamentals.html">0 · Fundamentals</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>Section map pending (2025 Act)</td></tr>
+<tr><td><a href="book-01-new-regime.html">1 · New regime</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>After Budget 1 Feb 2027</td></tr>
+<tr><td><a href="book-02-salary-structuring.html">2 · Salary structuring</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>Perquisite values; Labour Codes rollout</td></tr>
+<tr><td><a href="book-03-retirement.html">3 · EPF, VPF, EPS, NPS</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>EPFO withdrawal and PFRDA exit rules (late-2025 reforms)</td></tr>
+<tr><td><a href="book-04-deductions-schemes.html">4 · Deductions &amp; schemes</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>Small-savings rates each quarter</td></tr>
+<tr><td><a href="book-05-every-income.html">5 · Every income type</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>TDS thresholds; VDA and gaming rules</td></tr>
+<tr><td><a href="book-06-capital-gains.html">6 · Stock market &amp; capital gains</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>STT rates; MF classification</td></tr>
+<tr><td><a href="book-07-fno-trading.html">7 · F&amp;O &amp; trading</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>STT, audit fee, 2025-Act sections</td></tr>
+<tr><td><a href="book-08-credit-cards.html">8 · Credit cards &amp; rewards</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>Issuer terms; CBDT stance on rewards</td></tr>
+<tr><td><a href="book-09-real-estate.html">9 · Real estate</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>CII yearly; home-loan rates; state stamp duty</td></tr>
+<tr><td><a href="book-10-gold-alternatives.html">10 · Gold &amp; alternatives</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>Gold-loan RBI text; SGB series; import duty</td></tr>
+<tr><td><a href="book-11-loans-leverage.html">11 · Loans &amp; leverage</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>Repo/loan rates; bureau reporting cycle</td></tr>
+<tr><td><a href="book-12-insurance-family.html">12 · Insurance &amp; family</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>IRDAI circulars; nomination rules</td></tr>
+<tr><td><a href="book-13-long-term-wealth.html">13 · Long-term wealth</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>Return data; SWR research</td></tr>
+<tr><td><a href="book-14-annual-system.html">14 · Annual tax system</a></td><td><span class="tag tg">Complete (researched)</span></td><td>31 Dec 2026</td><td>2027 ITR dates; new form numbers</td></tr>
+
+
+<tr><td><a href="book-15-case-studies.html">15 · Advanced case studies</a></td><td><span class="tag tg">Complete</span></td><td>31 Dec 2026</td><td>Re-run after Budget 2027</td></tr>
+</table>
+<h3>Part III: your personal profile (fill progressively)</h3>
+<table>
+<tr><th>Data point</th><th>Value</th><th>Data point</th><th>Value</th></tr>
+<tr><td>Fixed salary (annual)</td><td>₹ ____</td><td>Employer / employee EPF</td><td>₹ ____ / ____</td></tr>
+<tr><td>Variable pay / bonus</td><td>₹ ____</td><td>VPF · NPS (employer/own)</td><td>₹ ____</td></tr>
+<tr><td>Monthly in-hand</td><td>₹ ____</td><td>Current regime</td><td>Old / New</td></tr>
+<tr><td>Rent paid · HRA received</td><td>₹ ____</td><td>Home / other loans</td><td>₹ ____</td></tr>
+<tr><td>Bank + FD</td><td>₹ ____</td><td>Equity / MF</td><td>₹ ____</td></tr>
+<tr><td>Real estate · land</td><td>₹ ____</td><td>Gold / physical</td><td>₹ ____</td></tr>
+<tr><td>Trading P&L (this year)</td><td>₹ ____</td><td>Losses carried forward</td><td>₹ ____ (type/year)</td></tr>
+<tr><td>Health / term cover</td><td>₹ ____</td><td>Goals (short/medium/long)</td><td>____</td></tr>
+</table>
+<p style="font-size:13px;color:var(--mut)">🔒 Never share PAN, Aadhaar, account or card numbers, passwords or OTPs. Approximate figures are enough for planning.</p>
+</section>
+
+</main></div>
+<footer>India Personal Tax & Wealth Masterclass · Edition 31 Dec 2026 · Educational research only. Confirm with a practising CA before acting on fact-dependent items.</footer>
+</body>
+</html>

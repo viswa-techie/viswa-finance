@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book 7 · F&O, Intraday & Trading Taxation</title><link rel="stylesheet" href="style.css"></head>
+<body style="--hc:#c0392b">
+<header><div class="wrap">
+<div class="crumb"><a href="India-Tax-Wealth-Masterclass.html">← Masterclass home</a> · <a href="book-06-capital-gains.html">Book 6</a> · Book 7 of 15 · ★ Priority volume</div>
+<h1>⚡ Book 7: F&O, Intraday & Trading Taxation</h1>
+<p>How futures, options and intraday trading are taxed for a salaried professional: classification, turnover, audit, ITR-3, advance tax, and how experienced traders use the set-off and carry-forward rules to <b>legally recover tax value from losses</b>. Includes a three-year worked case.</p>
+<p style="font-size:13.5px">Valid for <b>Tax Year 2026-27</b> · Researched 31 Dec 2026, including Budget 2026 changes (higher F&O STT from 1 Apr 2026, ITR-3 due date, audit-penalty-to-fee) · <span class="tag to" style="background:#fff">Sources at the end</span></p>
+<div class="pills"><span class="pill">16 chapters</span><span class="pill">Set-off matrix</span><span class="pill">Turnover & audit decision tree</span><span class="pill">20 legal tips</span><span class="pill">3-year case</span><span class="pill">15 MCQs</span></div>
+</div></header>
+
+<div class="layout">
+<nav>
+<b>Reality & rules</b>
+<a href="#c0">0 · Reality check first</a>
+<a href="#c1">1 · Classification</a>
+<a href="#c2">2 · What's new in 2026</a>
+<a href="#c3">3 · Computing trading income</a>
+<a href="#c4">4 · Allowable expenses</a>
+<a href="#c5">5 · Turnover calculation</a>
+<a href="#c6">6 · Tax audit & 44AD decision tree</a>
+<a href="#c7">7 · Books of accounts</a>
+<a href="#c8">8 · Set-off matrix</a>
+<a href="#c9">9 · Carry-forward & deadlines</a>
+<a href="#c10">10 · Regime choice for traders</a>
+<a href="#c11">11 · Advance tax</a>
+<a href="#c12">12 · ITR-3 walkthrough</a>
+<b>Strategy</b>
+<a href="#c13">13 · 20 legal tips</a>
+<a href="#c14">14 · 3-year worked case</a>
+<a href="#c15">15 · Special situations</a>
+<a href="#c16">16 · Mistakes & insights</a>
+<b>Review</b>
+<a href="#mcq">✅ MCQs</a>
+<a href="#rev">📝 Revision & sources</a>
+</nav>
+<main>
+
+<!-- C0 -->
+<section id="c0">
+<h2><span class="n">0</span>Reality check before tax planning</h2>
+<div class="grid g3">
+<div class="stat" style="background:linear-gradient(135deg,#c0392b,#7b3fc4)"><div class="v">91%</div><div class="l">of individual equity-derivative traders lost money in FY25 (SEBI study)</div></div>
+<div class="stat" style="background:linear-gradient(135deg,#c77700,#c0392b)"><div class="v">₹1.06 lakh Cr</div><div class="l">net losses of individuals in FY25, up 41% on FY24</div></div>
+<div class="stat" style="background:linear-gradient(135deg,#1f6fd1,#0f8a8a)"><div class="v">87.7%</div><div class="l">still lost money in FY26 (≈ ₹91,685 Cr), despite SEBI's curbs</div></div>
+</div>
+<div class="callout red"><b>Tax rules can soften a loss. They can't turn it into a profit.</b> At best, a ₹1L F&O loss eventually saves about ₹31,200 of tax (at 31.2%), and only if you later earn other non-salary income or business profits to absorb it. The remaining ₹68,800 is gone. This book teaches you to <b>stop leaving the ₹31,200 on the table</b>. It doesn't encourage trading. Never borrow to trade (Book 11).</div>
+</section>
+
+<!-- C1 -->
+<section id="c1">
+<h2><span class="n">1</span>Classification: what kind of income is each trade?</h2>
+<table>
+<tr><th>Activity</th><th>Classification</th><th>Head</th><th>Rate</th></tr>
+<tr><td>Equity futures & options (index/stock) on a recognised exchange</td><td><b>Non-speculative</b> business (an "eligible transaction" exempted from the speculation definition)</td><td>Business</td><td>Slab</td></tr>
+<tr><td>Currency derivatives on a recognised exchange</td><td>Non-speculative business</td><td>Business</td><td>Slab</td></tr>
+<tr><td>Commodity derivatives on a recognised association (CTT paid)</td><td>Non-speculative business</td><td>Business</td><td>Slab</td></tr>
+<tr><td><b>Intraday equity</b> (bought and sold the same day, no delivery)</td><td><b>Speculative</b> business</td><td>Business (speculation)</td><td>Slab</td></tr>
+<tr><td>Delivery-based equity (investment intent)</td><td>Capital gains (Book 6)</td><td>CG</td><td>20% / 12.5%</td></tr>
+<tr><td>High-frequency delivery trading as a business</td><td>Possibly non-speculative business <span class="tag tr">Fact-dependent</span></td><td>Business</td><td>Slab</td></tr>
+<tr><td>Crypto futures on offshore platforms</td><td>Unsettled: VDA/speculative/business debates <span class="tag tr">Take advice</span></td><td>—</td><td>Often 30% (VDA)</td></tr>
+<tr><td>Covered calls written against long-term shares</td><td>Premium = business; the shares stay capital assets</td><td>Business + CG</td><td>Mixed</td></tr>
+</table>
+<p>The F&O classification sits in the speculation definition (old Act 43(5)(d); in the Income-tax Act, 2025, the corresponding definitions are reported to sit in s.66 clauses). Speculative-loss rules are in <b>s.113 of the 2025 Act</b> (formerly s.73).</p>
+<div class="callout"><b>Why it matters:</b> non-speculative losses can offset <b>almost any income except salary</b> and carry forward 8 years. Speculative losses offset <b>only speculative income</b> and carry forward just 4 years.</div>
+</section>
+
+<!-- C2 -->
+<section id="c2">
+<h2><span class="n">2</span>What changed in 2026</h2>
+<table>
+<tr><th>Change</th><th>Detail</th><th>Effect on you</th></tr>
+<tr><td><b>STT hike on F&O</b> (Budget 2026, from 1 Apr 2026)</td><td>Futures: 0.02% → <b>0.05%</b> (sell). Options: premium on sale 0.1% → <b>0.15%</b>; on exercise 0.125% → <b>0.15%</b>.</td><td>Higher costs (deductible as a business expense). Break-even moves further away.</td></tr>
+<tr><td><b>Income-tax Act, 2025 in force</b> (1 Apr 2026)</td><td>Tax year concept; renumbered sections (audit at s.63, speculation loss at s.113, per published commentary)</td><td>Same economics. Old-Act losses continue for their original 8/4-year life.</td></tr>
+<tr><td><b>ITR-3 non-audit due date</b></td><td><b>31 August</b> (from FY 2025-26); audit cases 31 October; ITR-1/2 stay at 31 July</td><td>A month more for traders, but losses still need on-time filing</td></tr>
+<tr><td><b>Revised return window</b></td><td>Extended to <b>31 March</b> after the year-end (12 months), with a fee for late revisions; belated return still 31 December</td><td>More time to fix errors in a return filed on time</td></tr>
+<tr><td><b>ITR-U for loss returns</b></td><td>Allowed only if it <b>reduces</b> the loss claimed (from 1 Mar 2026)</td><td>You still can't use ITR-U to <i>add</i> a forgotten loss</td></tr>
+<tr><td><b>Audit default: penalty → fee</b></td><td>Reported as a graded fee (₹75,000 for a short delay, ₹1.5L beyond 30 days) under the new Act <span class="tag to">Verify</span></td><td>Audit deadlines matter even more</td></tr>
+<tr><td><b>SEBI F&O curbs</b> (Nov 2024 – Dec 2025)</td><td>Index contract size ≈ ₹15L minimum, one weekly expiry per exchange, upfront premium collection, intraday position-limit monitoring, delta-based OI, F&O pre-open session (Dec 2025)</td><td>Higher capital needed per trade; fewer expiry-day lottery trades</td></tr>
+</table>
+</section>
+
+<!-- C3 -->
+<section id="c3">
+<h2><span class="n">3</span>Computing trading income</h2>
+<div class="formula">Net F&O profit/loss for the year
+  = Σ (sale value − purchase value) on all closed / expired / exercised contracts
+  − brokerage, exchange charges, SEBI fees, stamp duty, GST on charges, <b>STT</b> (all deductible as business expenses)
+  − other allowable business expenses (Ch 4)
+  = Business income (non-speculative)   → add to total income, taxed at slab
+
+Intraday equity: same formula → speculative business income (kept separate)</div>
+<ul>
+<li><b>Options bought that expire worthless:</b> the loss is the premium paid plus charges.</li>
+<li><b>Options sold:</b> profit = premium received − cost to buy back (or nil if expired) − charges.</li>
+<li><b>Open positions at 31 March:</b> generally recognised when closed or expired (realisation basis), but accounting method and ICDS can matter for audited traders <span class="tag tr">Fact-dependent</span>. Be consistent.</li>
+<li><b>Broker's tax P&L</b> separates delivery, intraday and F&O, and lists charges. Use it as your base ledger, but reconcile it with contract notes and the bank ledger.</li>
+</ul>
+</section>
+
+<!-- C4 -->
+<section id="c4">
+<h2><span class="n">4</span>Allowable expenses: claim every genuine rupee</h2>
+<table>
+<tr><th>Expense</th><th>Allowable?</th><th>Notes</th></tr>
+<tr><td>Brokerage, exchange and clearing charges, SEBI fees, stamp duty, GST on them</td><td class="yes">Yes</td><td>From the broker's P&L / contract notes</td></tr>
+<tr><td><b>STT / CTT</b></td><td class="yes">Yes (business)</td><td>Not allowed for capital gains, but allowed here</td></tr>
+<tr><td>Demat AMC, DP charges</td><td class="yes">Yes</td><td>Proportionate if the demat is mixed with investments</td></tr>
+<tr><td>Internet, mobile (business-use share)</td><td class="yes">Yes</td><td>Keep a reasonable allocation and bills</td></tr>
+<tr><td>Laptop, monitors, phone (business use)</td><td class="yes">Depreciation</td><td>Computers ~40% WDV; half rate if used &lt; 180 days in the year</td></tr>
+<tr><td>Charting / data subscriptions, trading software, algo platform fees</td><td class="yes">Yes</td><td>Invoices</td></tr>
+<tr><td>Research / advisory subscriptions (SEBI-registered RAs/IAs)</td><td class="yes">Yes</td><td>Avoid unregistered "tip" services: illegal and risky</td></tr>
+<tr><td>Books and courses on trading</td><td class="part">Generally yes</td><td>If related to the existing business</td></tr>
+<tr><td>Home-office rent or electricity share</td><td class="part">Proportionate</td><td>Needs a genuine dedicated workspace <span class="tag tr">Fact-dependent</span></td></tr>
+<tr><td>CA / tax-audit fees</td><td class="yes">Yes</td><td>—</td></tr>
+<tr><td>Interest on money borrowed <i>for</i> trading</td><td class="part">Deductible</td><td>But borrowing to trade is strongly discouraged</td></tr>
+<tr><td>Personal expenses, fines, penalties</td><td class="no">No</td><td>—</td></tr>
+<tr><td>Losses from offshore crypto or illegal betting apps</td><td class="no">No</td><td>Not recognised as business losses</td></tr>
+</table>
+<div class="callout warn">Every expense increases a loss you'll carry forward, or reduces taxable profit. Keep <b>invoices in your name</b> and a <b>separate bank account</b> for trading. Inflated expenses are misreporting (200% penalty) and invite scrutiny of the whole return.</div>
+</section>
+
+<!-- C5 -->
+<section id="c5">
+<h2><span class="n">5</span>Turnover calculation (for audit and 44AD only, not for tax)</h2>
+<div class="formula">Futures & options turnover (ICAI Guidance Note on Tax Audit approach)
+  = Σ |profit or loss| of each settled contract / squared-off trade  (absolute values; losses counted as positive)
+  Practitioner views differ on whether option premium received on sale is added; most current
+  commentary follows the absolute-difference method. Confirm with your CA and apply consistently.
+Intraday (speculative) turnover = Σ |profit or loss| on each intraday trade
+Delivery shares held as business stock = actual sale value</div>
+<h3><span class="tag to">Example</span></h3>
+<table>
+<tr><th>Trade</th><th class="num">P&L</th><th class="num">Counts toward turnover</th></tr>
+<tr><td>Nifty CE bought & sold</td><td class="num">+40,000</td><td class="num">40,000</td></tr>
+<tr><td>BankNifty PE expired</td><td class="num">−25,000</td><td class="num">25,000</td></tr>
+<tr><td>Stock future (Infosys)</td><td class="num">+10,000</td><td class="num">10,000</td></tr>
+<tr><td>Nifty short strangle (adjusted)</td><td class="num">−60,000</td><td class="num">60,000</td></tr>
+<tr><td>Nifty CE sold, expired worthless</td><td class="num">+5,000</td><td class="num">5,000</td></tr>
+<tr><th>Net result / Turnover</th><th class="num">−30,000</th><th class="num">1,40,000</th></tr>
+</table>
+<p><b>Turnover is usually far smaller than people fear.</b> A retail trader with ₹5L of net losses typically has a turnover in the tens of lakhs, far below the ₹10 crore audit limit.</p>
+</section>
+
+<!-- C6 -->
+<section id="c6">
+<h2><span class="n">6</span>Tax audit and 44AD: the decision tree</h2>
+<ol class="steps">
+<li><b>Is turnover above ₹10 crore?</b> (₹10Cr applies when cash receipts and payments are ≤ 5%, which is always true for exchange trading; otherwise ₹1Cr.) → <b>Yes: audit mandatory.</b></li>
+<li><b>Did you opt for 44AD presumptive income</b> (≥ 6% of turnover) in any of the last 5 years and now declare less, with total income above the basic exemption? → <b>Yes: audit</b>, and you're out of 44AD for 5 years.</li>
+<li><b>Are you using 44AD this year but declaring profit below 6%</b>, with total income above the basic exemption? → <b>Yes: audit.</b></li>
+<li><b>None of the above</b> (normal books, turnover ≤ ₹10Cr, never opted for 44AD) → <b>No audit, even with losses.</b> File ITR-3 by 31 August.</li>
+</ol>
+<div class="grid g2">
+<div class="card" style="border-top:4px solid #c0392b"><h4>⚠️ The 44AD trap</h4>Some traders declare "6% of turnover" as income to avoid books. On a loss year that means paying tax on income you never earned. Opting out later locks you into audits for 5 years. Whether 44AD properly applies to F&O at all is <b>debated</b> among practitioners. <b>For a loss-making or low-profit trader, regular computation without 44AD is almost always better.</b></div>
+<div class="card" style="border-top:4px solid #14905b"><h4>✅ Audit cost-benefit</h4>A voluntary audit isn't needed for a loss to be carried forward. Losses carry forward when the ITR is filed on time, with proper P&L disclosure. Audit is needed only when the law triggers it. If it does: audit report by <b>30 Sep</b>, ITR by <b>31 Oct</b>.</div>
+</div>
+</section>
+
+<!-- C7 -->
+<section id="c7">
+<h2><span class="n">7</span>Books of accounts</h2>
+<p>Individuals in a (non-professional) business must maintain books if income exceeds about ₹2.5L or turnover exceeds about ₹25L in any of the preceding 3 years (thresholds per old s.44AA/rules; verify under the 2025 Act). Practical minimum set:</p>
+<ul class="check">
+<li>Broker tax P&L and ledger statement (F&O, intraday, delivery separated)</li>
+<li>Contract notes (the broker emails them daily; archive yearly)</li>
+<li>A dedicated bank account statement for pay-ins and pay-outs</li>
+<li>Expense invoices and a depreciation schedule</li>
+<li>A simple P&L and balance sheet (ITR-3 asks for these; the "no-accounts case" columns apply if books aren't required)</li>
+<li>A loss register (Book 6, Ch 16) with filing dates</li>
+</ul>
+</section>
+
+<!-- C8 -->
+<section id="c8">
+<h2><span class="n">8</span>The set-off matrix</h2>
+<p class="sub">Can the loss in each row reduce the income in each column? ✔ yes · ✘ no. "Same year" = intra-/inter-head set-off; "Future" = after carry-forward.</p>
+<table>
+<tr><th>Loss ↓ / Income →</th><th>Salary</th><th>Bank interest</th><th>Dividends</th><th>Rent (HP)</th><th>Capital gains</th><th>Other business</th><th>Speculative income</th><th>Future business income</th><th>Future capital gains</th></tr>
+<tr><td><b>F&O (non-spec.)</b></td><td class="no">✘</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔ 8 yrs</td><td class="no">✘</td></tr>
+<tr><td><b>Intraday (spec.)</b></td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="yes">✔</td><td class="part">Spec. only, 4 yrs</td><td class="no">✘</td></tr>
+<tr><td><b>STCL</b></td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="yes">✔ ST & LT</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="yes">✔ 8 yrs</td></tr>
+<tr><td><b>LTCL</b></td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="part">LTCG only</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="part">LTCG, 8 yrs</td></tr>
+<tr><td><b>Other business loss</b> (e.g. freelancing)</td><td class="no">✘</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔</td><td class="yes">✔ 8 yrs</td><td class="no">✘</td></tr>
+<tr><td><b>Crypto / VDA</b></td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td><td class="no">✘</td></tr>
+</table>
+<div class="callout red"><b>Salary can never be reduced by any business loss</b>, speculative or not. This is a statutory bar, not a regime choice. Brought-forward business losses can be set off only against <b>business income</b> (any business, F&O or other), never against capital gains or other heads in later years.</div>
+<div class="callout ok"><b>The underused lever:</b> in the <b>same year</b>, an F&O loss can absorb your <b>STCG (20%), LTCG (12.5%), FD interest (31.2%), dividends and rent</b>. Experienced investors book realised gains in the same year as a loss to use it immediately, rather than waiting years for F&O profits that may never come. That's legitimate: it's how the set-off rules are designed.</div>
+</section>
+
+<!-- C9 -->
+<section id="c9">
+<h2><span class="n">9</span>Carry-forward, deadlines and consequences</h2>
+<table>
+<tr><th>Loss</th><th>Carry-forward</th><th>Set off against (future)</th><th>Condition</th></tr>
+<tr><td>Non-speculative (F&O)</td><td><b>8 tax years</b></td><td>Any business income</td><td>Loss return filed by the due date</td></tr>
+<tr><td>Speculative (intraday)</td><td><b>4 tax years</b></td><td>Speculative income only</td><td>Same</td></tr>
+<tr><td>Capital loss</td><td>8 tax years</td><td>Capital gains (LTCL → LTCG only)</td><td>Same</td></tr>
+<tr><td>Losses from 1961-Act years</td><td>Remaining period of the original 8/4 years</td><td>As before</td><td>Continue to show in Schedule CFL</td></tr>
+</table>
+<h3><span class="tag tr">What a late or wrong return costs you</span></h3>
+<table>
+<tr><th>Mistake</th><th>Consequence</th></tr>
+<tr><td>ITR filed after the due date (belated)</td><td>Business and capital losses of that year <b>can't be carried forward</b>. Late fee ₹5,000 (₹1,000 if income ≤ ₹5L).</td></tr>
+<tr><td>F&O not reported (ITR-2 instead of ITR-3)</td><td>Loss lost; defective-return or mismatch notice (AIS shows the F&O turnover)</td></tr>
+<tr><td>Loss reported but brought-forward loss omitted in Schedule CFL in a later year</td><td>Continuity can be questioned. Always carry the table forward.</td></tr>
+<tr><td>Forgot a loss, original window over</td><td>ITR-U <b>can't add</b> a loss (it can only reduce one)</td></tr>
+<tr><td>Audit required but not done</td><td>Graded fee/penalty; the return may be treated as defective</td></tr>
+<tr><td>Return filed on time with an error</td><td>Fix with a <b>revised return by 31 March</b> after the year-end (fee may apply for later revisions)</td></tr>
+</table>
+<div class="callout warn"><b>Rule #1 of trading tax: file ITR-3 on time every year you trade, even with a loss and zero tax payable.</b> A ₹3L loss reported on time can be worth up to ₹93,600 of future tax at 31.2%. Reported late, it's worth ₹0.</div>
+</section>
+
+<!-- C10 -->
+<section id="c10">
+<h2><span class="n">10</span>Regime choice for traders</h2>
+<ul>
+<li>F&O makes you a person with <b>business income</b>. The new regime is the default.</li>
+<li>To use the old regime you must file <b>Form 10-IEA</b> before the ITR due date. After opting out, you can return to the new regime <b>only once</b>. After that, the old regime isn't available again while you have business income.</li>
+<li>Most salaried traders are better off in the <b>new regime</b> (Book 1). F&O income is taxed at slab either way, and the set-off rules are identical in both regimes, except that house-property loss set-off is blocked in the new regime.</li>
+<li><b>Trap:</b> someone who opted for the old regime in a heavy-deduction year (a home loan, say), then later wants the new regime, uses up their one-time switch.</li>
+</ul>
+</section>
+
+<!-- C11 -->
+<section id="c11">
+<h2><span class="n">11</span>Advance tax for traders</h2>
+<p>Profitable trading adds to your tax beyond salary TDS. If the extra tax is ≥ ₹10,000, pay advance tax: <b>15% by 15 Jun, 45% by 15 Sep, 75% by 15 Dec, 100% by 15 Mar</b>. Unlike capital gains, there's no automatic 234C relief for business profits that arise later in the year, so estimate realistically each quarter.</p>
+<div class="grid g2">
+<div class="card"><h4>Shortcut</h4>Give your employer a <b>Form 12BAA</b>-style declaration of other income where payroll accepts it, so salary TDS rises. Many payrolls only accept TDS/TCS details, though; otherwise pay advance tax yourself on the portal.</div>
+<div class="card"><h4>Loss year</h4>No advance tax. If you paid advance tax in a profitable first half and ended in a loss, claim the <b>refund</b> in the ITR.</div>
+</div>
+</section>
+
+<!-- C12 -->
+<section id="c12">
+<h2><span class="n">12</span>ITR-3 walkthrough for a salaried trader</h2>
+<ol class="steps">
+<li><b>Choose ITR-3</b> (any business income). Regime: new by default; Form 10-IEA if opting out.</li>
+<li><b>Schedule S</b>: salary from Form 16.</li>
+<li><b>Schedule BP + P&L</b>: F&O turnover, gross profit/loss, expenses, net profit/loss. Fill intraday separately as speculative income. Use the "no-accounts case" section if you're not required to maintain books, otherwise the full P&L and balance sheet.</li>
+<li><b>Schedule CG</b>: delivery-based trades (from the broker's capital-gains report).</li>
+<li><b>Schedule OS</b>: interest and dividends.</li>
+<li><b>Schedule CYLA</b>: current-year set-off (F&O loss against CG, OS, HP).</li>
+<li><b>Schedule BFLA</b>: brought-forward losses set off.</li>
+<li><b>Schedule CFL</b>: losses carried forward, year by year (copy last year's table and update it).</li>
+<li><b>Schedule AL</b>: assets and liabilities, if total income is above ₹50L.</li>
+<li><b>Schedule FA</b>: if you hold foreign assets.</li>
+<li><b>Verify</b> against AIS (F&O and intraday turnover appear there), pay any balance tax, file <b>by 31 August</b> (non-audit), and <b>e-verify within 30 days</b>.</li>
+</ol>
+</section>
+
+<!-- C13 -->
+<section id="c13">
+<h2><span class="n">13</span>20 legal tips: how informed traders use the rules</h2>
+<div class="grid g2">
+<div class="card"><h4>🗓️ Compliance multipliers</h4><ol>
+<li><b>File ITR-3 on time, every year</b>, even with losses. That's what keeps the 8-year carry-forward alive.</li>
+<li><b>Maintain Schedule CFL continuity</b> every year, even when you don't trade.</li>
+<li><b>Never adopt 44AD in a loss year</b>, to avoid the phantom income and the 5-year audit lock.</li>
+<li><b>Compute turnover correctly</b> (absolute P&L). Overstating it can push you into an unnecessary audit.</li>
+<li><b>Revise within the window</b> (by 31 March) if you spot an error. Don't wait for ITR-U, which can't add losses.</li></ol></div>
+<div class="card"><h4>♻️ Using losses faster</h4><ol start="6">
+<li><b>Same-year set-off against STCG, LTCG, interest, dividends and rent.</b> Realise gains you intended to take anyway in the year of the loss.</li>
+<li><b>Set it off against high-rate income first</b> (slab interest at 31.2% and STCG at 20%, ahead of exempt-range LTCG). Check the utility's set-off order.</li>
+<li><b>Prefer non-speculative over speculative exposure:</b> stock futures instead of intraday cash trades give similar exposure, but the losses get the wider 8-year set-off. (A tax observation, not trading advice.)</li>
+<li><b>A side business adds absorbing power:</b> brought-forward F&O losses can offset future profits from <i>any</i> business, such as freelancing or consulting (Book 5, Ch 8).</li>
+<li><b>Close losing positions before 31 March</b> if you'd exit anyway, so the loss lands in the year where you have gains to absorb it.</li></ol></div>
+<div class="card"><h4>💸 Expense & cost discipline</h4><ol start="11">
+<li><b>Claim every genuine expense</b>: STT, charges, data, software, depreciation, CA fees.</li>
+<li><b>Use a dedicated bank account and demat</b> for trading, so classification and expenses are clean.</li>
+<li><b>Budget for the 2026 STT hike</b>: futures 0.05%, options 0.15%. Model the costs before every strategy.</li>
+<li><b>No GST registration needed</b> for trading in securities: it isn't a supply of goods or services.</li>
+<li><b>Keep investment and trading separate:</b> holdings above 12 months can stay capital gains under CBDT's 2016 guidance, if you're consistent.</li></ol></div>
+<div class="card"><h4>🏛️ Structure & family</h4><ol start="16">
+<li><b>Decide your regime once, for the long term</b>. With business income you get only one switch back to the new regime.</li>
+<li><b>Each family member trades only their own money</b>. Trading with funds gifted to a spouse clubs the income (and losses) back to you.</li>
+<li><b>Pay advance tax in profitable quarters</b> to avoid 234B/C interest.</li>
+<li><b>Keep audit dates if you need one:</b> report by 30 Sep, ITR by 31 Oct. Missing them now attracts graded fees.</li>
+<li><b>Write your own rules:</b> a hard cap on capital at risk (e.g. ≤ 5% of net worth) does more for your wealth than any tax tip.</li></ol></div>
+</div>
+</section>
+
+<!-- C14 -->
+<section id="c14">
+<h2><span class="n">14</span>Three-year worked case: Arjun (salaried, new regime)</h2>
+<table>
+<tr><th></th><th class="num">Year 1 (2026-27)</th><th class="num">Year 2 (2027-28)</th><th class="num">Year 3 (2028-29)</th></tr>
+<tr><td>Salary (taxable after SD)</td><td class="num">24,25,000</td><td class="num">26,25,000</td><td class="num">29,25,000</td></tr>
+<tr><td>F&O result</td><td class="num">(4,00,000)</td><td class="num">+1,50,000</td><td class="num">+3,00,000</td></tr>
+<tr><td>Intraday result</td><td class="num">—</td><td class="num">(30,000)</td><td class="num">+10,000</td></tr>
+<tr><td>Equity STCG (delivery)</td><td class="num">1,00,000</td><td class="num">—</td><td class="num">—</td></tr>
+<tr><td>FD interest</td><td class="num">50,000</td><td class="num">50,000</td><td class="num">50,000</td></tr>
+<tr><th>Same-year set-off</th><td class="num">F&O loss absorbs STCG 1L + interest 50k → <b>₹2.5L carried forward</b></td><td class="num">Intraday loss 30k: can't offset F&O → <b>carried forward (spec., 4 yrs)</b></td><td class="num">Intraday 10k absorbed by b/f spec. loss → 20k left</td></tr>
+<tr><th>Brought-forward set-off</th><td class="num">—</td><td class="num">b/f F&O 2.5L vs F&O 1.5L → <b>₹1L left</b></td><td class="num">b/f F&O 1L vs 3L → taxable F&O 2L</td></tr>
+<tr><th>Non-salary income taxed</th><td class="num">0</td><td class="num">50,000 (interest)</td><td class="num">2,00,000 + 50,000</td></tr>
+<tr><th>Tax saved by the loss (approx.)</th><td class="num">STCG 20,800 + interest 15,600</td><td class="num">1.5L × 31.2% = 46,800</td><td class="num">1L × 31.2% = 31,200</td></tr>
+</table>
+<div class="grid g2">
+<div class="callout ok"><b>Total tax value recovered from the ₹4L loss:</b> about <b>₹1,14,400</b> over three years, because every return was filed by 31 August.</div>
+<div class="callout red"><b>If the Year 1 return had been late:</b> the ₹2.5L carry-forward is lost, and Years 2–3 cost about <b>₹78,000</b> more tax. The same-year set-off still works, though.</div>
+</div>
+</section>
+
+<!-- C15 -->
+<section id="c15">
+<h2><span class="n">15</span>Special situations</h2>
+<table>
+<tr><th>Situation</th><th>Treatment</th></tr>
+<tr><td>Hedging a long-term portfolio with index puts</td><td>Put P&L = business (non-speculative); shares = capital gains. A hedge gain is taxed at slab while the portfolio loss is unrealised, a <b>mismatch</b> to plan for.</td></tr>
+<tr><td>Covered calls on long-held shares</td><td>Premium = business income. If shares are called away (physical settlement), the share sale is capital gains with STT.</td></tr>
+<tr><td>Physical settlement of stock F&O at expiry</td><td>The derivative leg is business; the resulting delivery becomes a share purchase/sale (capital gains or business depending on intent) <span class="tag tr">Fact-dependent</span></td></tr>
+<tr><td>Trading via a foreign broker (US options) under LRS</td><td>LRS restrictions on margin/derivatives trading abroad apply. Tax: business income; Schedule FA; foreign tax credit if applicable <span class="tag tr">Check FEMA first</span></td></tr>
+<tr><td>Algo / API trading</td><td>Same tax treatment. Platform and API fees are deductible.</td></tr>
+<tr><td>NRI or RNOR trading in India</td><td>Indian-source business income; DTAA may apply; TDS considerations</td></tr>
+<tr><td>Trading in a spouse's or parent's account with your money</td><td>Clubbing (spouse) or benami/genuineness issues. Avoid.</td></tr>
+<tr><td>Losses on unregulated apps, "dabba" trading, offshore binary options</td><td>Illegal; not recognised; serious legal risk</td></tr>
+</table>
+</section>
+
+<!-- C16 -->
+<section id="c16">
+<h2><span class="n">16</span>Common mistakes and community insights</h2>
+<div class="grid g2">
+<div class="card"><h4>❌ Top mistakes</h4><ol>
+<li>Filing ITR-1/2 and ignoring F&O ("it was a loss anyway")</li>
+<li>Filing after the due date and losing the carry-forward</li>
+<li>Treating F&O as capital gains</li>
+<li>Assuming F&O losses reduce salary</li>
+<li>Using 44AD at 6% in a loss year</li>
+<li>Over-counting turnover (adding premium plus contract value) and getting a needless audit</li>
+<li>Forgetting Schedule CFL in the following year</li>
+<li>Mixing intraday into F&O</li>
+<li>Not paying advance tax in a profitable year</li>
+<li>Flip-flopping between regimes with business income</li></ol></div>
+<div class="card"><h4>💬 Community insights (anecdotal: verify)</h4><ul>
+<li>CAs widely report the <b>most common notice trigger</b> is F&O turnover appearing in AIS while the taxpayer filed ITR-1/2.</li>
+<li>Traders report using <b>broker "tax P&L" exports</b> directly in tax software. Accuracy is generally good, but check corporate actions and expiry-day physical settlements.</li>
+<li>A recurring forum myth: "loss above X needs an audit". In fact, <b>losses alone don't trigger audit</b> (Ch 6).</li>
+<li>Many report quitting F&O after reviewing their 3-year P&L for ITR filing. The tax return is often the first honest scorecard.</li></ul></div>
+</div>
+</section>
+
+<!-- MCQ -->
+<section id="mcq">
+<h2><span class="n">✅</span>MCQs: Book 7</h2>
+<div class="mcq"><b>1.</b> Is equity F&O income speculative or non-speculative?<details><summary>Answer</summary><div class="body">Non-speculative business income (exchange-traded derivatives are excluded from "speculation").</div></details></div>
+<div class="mcq"><b>2.</b> Can an F&O loss of ₹2L reduce your ₹25L salary?<details><summary>Answer</summary><div class="body">No. Business losses can never be set off against salary.</div></details></div>
+<div class="mcq"><b>3.</b> In the same year you have an F&O loss of ₹2L and STCG of ₹3L. Taxable STCG?<details><summary>Answer</summary><div class="body">₹1L. The F&O (business) loss can be set off against capital gains in the same year.</div></details></div>
+<div class="mcq"><b>4.</b> Can last year's carried-forward F&O loss be set off against this year's STCG?<details><summary>Answer</summary><div class="body">No. Brought-forward business losses offset only business income.</div></details></div>
+<div class="mcq"><b>5.</b> Carry-forward period for an intraday loss?<details><summary>Answer</summary><div class="body">4 years, against speculative income only.</div></details></div>
+<div class="mcq"><b>6.</b> Trades: +₹50k, −₹80k, +₹20k. Turnover (absolute method)?<details><summary>Answer</summary><div class="body">₹1,50,000 (the net result is −₹10k).</div></details></div>
+<div class="mcq"><b>7.</b> Turnover ₹40L, loss ₹6L, never opted 44AD. Is an audit needed?<details><summary>Answer</summary><div class="body">No. Turnover is below ₹10Cr and 44AD was never used.</div></details></div>
+<div class="mcq"><b>8.</b> Non-audit ITR-3 due date for Tax Year 2026-27 returns?<details><summary>Answer</summary><div class="body">31 August 2027 (per the Budget 2026 change; verify the yearly notification).</div></details></div>
+<div class="mcq"><b>9.</b> STT on the sale of an options premium from 1 Apr 2026?<details><summary>Answer</summary><div class="body">0.15% (up from 0.1%). Futures: 0.05% (up from 0.02%).</div></details></div>
+<div class="mcq"><b>10.</b> Is STT deductible for F&O income?<details><summary>Answer</summary><div class="body">Yes, as a business expense (unlike capital gains).</div></details></div>
+<div class="mcq"><b>11.</b> You forgot to report an F&O loss and the revised-return window has closed. Can ITR-U fix it?<details><summary>Answer</summary><div class="body">No. ITR-U can only reduce a loss, not add one.</div></details></div>
+<div class="mcq"><b>12.</b> You opted out of the new regime with F&O income, then came back. Can you opt out again next year?<details><summary>Answer</summary><div class="body">No, not while you have business income. The switch back is a one-time option.</div></details></div>
+<div class="mcq"><b>13.</b> Do F&O traders need GST registration?<details><summary>Answer</summary><div class="body">No. Trading in securities isn't a supply of goods or services for GST.</div></details></div>
+<div class="mcq"><b>14.</b> Does a carried-forward F&O loss offset future freelancing profit?<details><summary>Answer</summary><div class="body">Yes. Brought-forward non-speculative business losses can offset any business or professional income.</div></details></div>
+<div class="mcq"><b>15.</b> What share of individual F&O traders lost money in FY25 per SEBI?<details><summary>Answer</summary><div class="body">About 91% (and 87.7% in FY26).</div></details></div>
+</section>
+
+<section id="rev">
+<h2><span class="n">📝</span>Revision, actions & sources</h2>
+<div class="grid g2">
+<div class="card"><h4>Key takeaways</h4><ol>
+<li>F&O = non-speculative business; intraday = speculative; both at slab.</li>
+<li>Losses never touch salary. Same year, F&O losses can absorb CG, interest, dividends and rent.</li>
+<li>Carry forward 8 yrs (F&O) / 4 yrs (intraday), only with an on-time ITR-3 (31 Aug).</li>
+<li>Turnover = absolute P&L. Audit only above ₹10Cr or in 44AD situations.</li>
+<li>Avoid 44AD in loss years.</li>
+<li>STT up from April 2026 (futures 0.05%, options 0.15%); fully deductible.</li>
+<li>Business income means a one-time switch back to the new regime. Choose carefully.</li>
+<li>About 9 in 10 traders lose. Tax efficiency only recovers a fraction.</li></ol></div>
+<div class="card"><h4>Do this month</h4><ul class="check">
+<li>Download your broker's tax P&L (FY to date): F&O, intraday, delivery</li>
+<li>Compute turnover and net result; check for any 44AD history</li>
+<li>If loss-making: plan same-year set-off against gains or interest before 31 March</li>
+<li>If profitable: pay advance tax by 15 March</li>
+<li>Collect expense invoices and set up a depreciation schedule</li>
+<li>Calendar: ITR-3 by 31 Aug 2027; e-verify within 30 days</li>
+<li>Update your loss register and Schedule CFL notes</li></ul></div>
+</div>
+<h3>Sources consulted (31 Dec 2026)</h3>
+<ul style="font-size:13.5px">
+<li>STT hike from 1 Apr 2026: <a href="https://taxguru.in/income-tax/stt-rates-futures-options-hiked-1st-april-2026.html">TaxGuru</a>, <a href="https://www.business-standard.com/markets/news/markets-fm-hikes-stt-on-fo-trades-surprise-move-126020100888_1.html">Business Standard</a>, <a href="https://www.icicidirect.com/ilearn/futures-and-options/articles/stt-changes-in-budget-2026-what-f-o-traders-should-know">ICICI Direct</a></li>
+<li>SEBI F&O studies: <a href="https://www.business-standard.com/markets/news/net-losses-of-traders-in-fo-widens-in-fy25-sebi-study-125070701221_1.html">FY25 (Business Standard)</a>, <a href="https://www.businesstoday.in/personal-finance/story/87-7-of-fo-traders-lost-money-in-fy26-despite-sebi-curbs-why-retail-investors-keep-losing-567419-2026-11-14">FY26 (Business Today)</a></li>
+<li>Audit and turnover: <a href="https://cleartax.in/s/fo-trader-return-filing">ClearTax</a>, <a href="https://taxguru.in/income-tax/tax-audit-requirement-f-o-transactions.html">TaxGuru</a>, <a href="https://circ.icai.org/wp-content/uploads/2022/08/CIRC-ICAI-TAX-AUDIT-44AB-CA-RAJESH-MEHTA-INDORE.pdf">ICAI CIRC material</a></li>
+<li>2025 Act sections and carry-forward: <a href="https://www.incometaxindia.gov.in/w/section-113-98">incometaxindia.gov.in (s.113)</a>, <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/set-offcarry-forward-losses">e-filing help: set-off/carry-forward</a>, <a href="https://upstox.com/news/personal-finance/tax/income-tax-act-2025-f-and-o-taxation-turnover-calculation-loss-set-off-and-carry-forward-explained/article-200609/">Upstox explainer</a></li>
+<li>Due dates and revised returns: <a href="https://www.businesstoday.in/personal-finance/tax/story/itr-due-dates-revised-returns-and-audit-penalties-3-big-tax-changes-from-ay-2026-27-537295-2026-06-17">Business Today</a>, <a href="https://cleartax.in/s/due-date-tax-filing">ClearTax</a></li>
+<li>Budget 2026 changes (ITR-U for loss returns, audit fee): <a href="https://taxguru.in/income-tax/10-important-introduced-finance-bill-2026.html">TaxGuru</a>, <a href="https://incometaxindia.gov.in/Documents/Budget2026/FAQs-Budget-2026.pdf">CBDT Budget 2026 FAQs</a></li>
+<li>SEBI F&O framework: <a href="https://zerodha.com/z-connect/kite/a-short-brief-on-the-new-sebi-measures-for-the-fo-space">Zerodha Z-Connect</a>, <a href="https://www.business-standard.com/markets/news/sebi-fo-revamp-new-oi-metric-position-limits-july-december-rollout-125052901798_1.html">Business Standard</a></li>
+</ul>
+<p style="font-size:13px;color:var(--mut)">Secondary sources disagree on some details (the option-premium turnover method, audit fee amounts, 2025-Act section numbers). Those points are tagged "Fact-dependent" or "Verify" above.</p>
+<div class="pager" style="margin-top:14px"><a href="book-06-capital-gains.html"><span>← Previous</span>Book 6: Capital Gains</a><a href="book-08-credit-cards.html" style="text-align:right"><span>Next →</span>Book 8: Credit Cards & Rewards</a></div>
+</section>
+</main></div>
+<footer>Book 7 · Tax Year 2026-27 edition · Researched 31 Dec 2026 · Educational only; not trading or investment advice. Confirm audit and turnover positions with a practising CA.</footer>
+</body></html>
